@@ -86,4 +86,3 @@ Key Takeaways
 3. Parent-Child Correlation for Privilege Exploits: Standalone alerts on consent.exe only indicate that elevation occurred; inspecting the PPID is required to identify the root execution vector.
 
 
-<img width="1261" height="957" alt="IMG_6533" src="https://github.com/user-attachments/assets/601b2f43-d315-431b-9020-3f7e3477af6d" />
